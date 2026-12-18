@@ -1,4 +1,4 @@
-package org.elis.restaurant;
+package org.elis.restaurant.service.mock;
 
 import org.elis.restaurant.entity.*;
 import org.elis.restaurant.repository.ReservationRepository;
@@ -17,7 +17,6 @@ import org.mockito.Mockito;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.test.context.ContextConfiguration;
-import org.springframework.test.context.bean.override.mockito.MockitoBean;
 
 import java.time.Clock;
 import java.time.LocalDate;

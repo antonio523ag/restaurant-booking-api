@@ -90,7 +90,7 @@
         <!-- Test: solo dipendenze, nessun file in src/test (i test li scrive lo studente) -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-test</artifactId>
+            <artifactId>spring-boot-starter-webmvc-test</artifactId>
             <scope>test</scope>
         </dependency>
         <!-- In Spring Boot 4 @DataJpaTest vive nel modulo dedicato data-jpa-test -->

@@ -1,9 +1,7 @@
-package org.elis.restaurant;
+package org.elis.restaurant.repository;
 
 
-import org.apache.catalina.LifecycleState;
 import org.elis.restaurant.entity.RestaurantTable;
-import org.elis.restaurant.repository.RestaurantTableRepository;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;

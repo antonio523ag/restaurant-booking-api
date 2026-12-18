@@ -1,5 +1,6 @@
-package org.elis.restaurant;
+package org.elis.restaurant.service.standard;
 
+import org.elis.restaurant.RestaurantBookingApplication;
 import org.elis.restaurant.entity.RestaurantTable;
 import org.elis.restaurant.entity.TimeSlot;
 import org.elis.restaurant.entity.User;
