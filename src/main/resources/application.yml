@@ -1,0 +1,45 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: restaurant-booking-api
+
+  datasource:
+    url: jdbc:h2:mem:restaurantdb;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    # data.sql viene eseguito DOPO che Hibernate ha creato lo schema
+    defer-datasource-initialization: true
+    open-in-view: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+app:
+  jwt:
+    # Chiave HMAC in Base64 (>= 256 bit). In produzione va passata da variabile d'ambiente: JWT_SECRET
+    secret: ${JWT_SECRET:R6Wgdeg7l4TdPRRoeg14DRi/vdtDlrulQxHFtFDxWbqV4QlB1uX1s4CWEAaH9Qef}
+    expiration-ms: 3600000   # 1 ora
+    issuer: restaurant-booking-api
+
+logging:
+  level:
+    org.elis.restaurant: DEBUG
+    org.springframework.security: INFO
