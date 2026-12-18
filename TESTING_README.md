@@ -68,7 +68,6 @@ class ReservationServiceTest {
     @Mock ReservationRepository reservationRepository;
     @Mock TableService tableService;
     @Mock NotificationService notificationService;
-
     static final ZoneId ZONE = ZoneId.of("Europe/Rome");
     static final LocalDate TODAY = LocalDate.of(2030, 1, 15);
     Clock clock = Clock.fixed(TODAY.atStartOfDay(ZONE).plusHours(10).toInstant(), ZONE);

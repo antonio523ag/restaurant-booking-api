@@ -52,7 +52,7 @@ public class ReservationService {
             throw new IllegalArgumentException("Il numero di ospiti deve essere almeno 1");
         }
 
-        LocalDate today = LocalDate.now(clock);
+        LocalDate today = LocalDate.now();
         if (date.isBefore(today)) {
             throw new InvalidReservationDateException(
                     "Impossibile prenotare per il " + date + ": la data è nel passato");
